@@ -1,0 +1,8 @@
+CREATE SCHEMA IF NOT EXISTS jpa_demo;
+
+CREATE TABLE IF NOT EXISTS jpa_demo.customer
+(
+    id         BIGINT PRIMARY KEY GENERATED ALWAYS AS IDENTITY,
+    first_name VARCHAR(255),
+    last_name  VARCHAR(255)
+);
